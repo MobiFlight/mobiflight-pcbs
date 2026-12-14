@@ -1,0 +1,81 @@
+
+(rules PCB mobiflight-cube-system-adapter.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 250.0)
+    (clearance 200.0)
+    (clearance 125.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 200.0 (type +5V,Default))
+    (clearance 0.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_800:400_um"
+    (shape
+      (circle F.Cu 800.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 800.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_800:400_um" "Via[0-1]_800:400_um" default
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (via 
+    "Via[0-1]_800:400_um-+5V,Default" "Via[0-1]_800:400_um" +5V,Default
+  )
+  (via 
+    "Via[0-1]_600:300_um-+5V,Default" "Via[0-1]_600:300_um" +5V,Default
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_800:400_um"
+  )
+  (viaRule
+    +5V,Default "Via[0-1]_600:300_um-+5V,Default"
+  )
+  (class default
+    GND BTN01 BTN02 BTN03 BTN04 BTN05 LED01 LED02
+    LED04 LED05 "SW01-1" "SW01-3" "SW02-1" "SW02-3" "SW03-1" "SW03-3"
+    "SW04-1" "SW04-3" "SW05-1" "SW05-3" +5VD "SHIFT_SPI_1" "SHIFT_SPI_2" "SHIFT_SPI_3"
+    "7SEG-DIN" "7SEG-CS" "7SEG-CLK" "ENC1-A" "ENC1-B" "ENC1-SW" "ENC2-A" "ENC2-B"
+    "ENC2-SW" "ENC3-A" "ENC3-B" "ENC3-SW" POT1 +3V3 POT2 "I2C_SDA"
+    "I2C_SCL" LED03 SERVO1 "STEPPER1_1" "STEPPER1_2" "STEPPER1_3" "STEPPER1_4" LED06
+    BTN06 "ENC4-A" "ENC4-B" "unconnected-(U1-12V-Pad1)" "unconnected-(U1-12V-Pad2)" "unconnected-(U1-12V-Pad67)" "unconnected-(U1-12V-Pad68)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 250.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+  (class +5V,Default
+    +5V
+    (clearance_class +5V,Default)
+    (via_rule +5V,Default)
+    (rule
+      (width 300.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)
