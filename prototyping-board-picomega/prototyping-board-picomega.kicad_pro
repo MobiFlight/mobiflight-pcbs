@@ -533,7 +533,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
@@ -587,6 +587,10 @@
       {
         "netclass": "+5V",
         "pattern": "VCC"
+      },
+      {
+        "netclass": "+5V",
+        "pattern": "+5VD"
       }
     ]
   },
@@ -776,7 +780,7 @@
         "uuid": "fd470e95-4861-44fe-b1e4-6d8a7c66e144"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J16",
     "variants": []
   },
   "sheets": [
