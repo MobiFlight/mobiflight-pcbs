@@ -7456,17 +7456,17 @@
 	)
 	(global_label "LED01"
 		(shape input)
-		(at 132.08 219.71 0)
+		(at 109.22 227.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "61a9c15a-483a-4d59-a3aa-b6d3ce5e06e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 219.71 0)
+			(at 101.0229 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7474,7 +7474,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -7960,7 +7960,7 @@
 	)
 	(global_label "I2C_SCL"
 		(shape input)
-		(at 195.58 232.41 0)
+		(at 132.08 219.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7970,7 +7970,7 @@
 		)
 		(uuid "826b5161-185f-4653-82ed-5cb0f3f12bf0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.58 232.41 0)
+			(at 132.08 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8008,7 +8008,7 @@
 	)
 	(global_label "I2C_SDA"
 		(shape input)
-		(at 172.72 232.41 180)
+		(at 109.22 219.71 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8018,7 +8018,7 @@
 		)
 		(uuid "86b2d302-342c-4963-b74a-16ec60c312ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.72 232.41 0)
+			(at 109.22 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8368,7 +8368,7 @@
 	)
 	(global_label "BTN05"
 		(shape input)
-		(at 109.22 219.71 180)
+		(at 172.72 232.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8378,7 +8378,7 @@
 		)
 		(uuid "a2f01888-47e9-4617-a4ca-2f756e8c16e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 219.71 0)
+			(at 172.72 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9304,17 +9304,17 @@
 	)
 	(global_label "BTN06"
 		(shape input)
-		(at 109.22 227.33 180)
+		(at 195.58 232.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d6753fb6-e4b5-4700-a9fb-8cacda6e7bed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 227.33 0)
+			(at 203.8981 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9322,7 +9322,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
