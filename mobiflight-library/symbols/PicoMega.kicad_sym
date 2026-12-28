@@ -680,10 +680,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at -20.32 -16.51 180)
 				(length 2.54)
-				(name "GND"
+				(name "BOOT_SEL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -698,10 +698,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at 20.32 -16.51 0)
 				(length 2.54)
-				(name "GND"
+				(name "RESET"
 					(effects
 						(font
 							(size 1.27 1.27)

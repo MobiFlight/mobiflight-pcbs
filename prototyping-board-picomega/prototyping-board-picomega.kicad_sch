@@ -3705,10 +3705,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin input line
 					(at -20.32 -16.51 180)
 					(length 2.54)
-					(name "GND"
+					(name "BOOT_SEL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3723,10 +3723,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin input line
 					(at 20.32 -16.51 0)
 					(length 2.54)
-					(name "GND"
+					(name "RESET"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4428,6 +4428,356 @@
 				)
 			)
 			(symbol "Switch_SMD_5x5_Wuerth_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch_SMD_5x5_Wuerth_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Switch_SMD_5x5_Wuerth"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Own_Library:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C92589"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Switch_SMD_5x5_Wuerth_1_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch_SMD_5x5_Wuerth_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Switch_SMD_5x5_Wuerth"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Own_Library:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C92589"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Switch_SMD_5x5_Wuerth_2_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -5711,7 +6061,7 @@
 		)
 		(uuid "e8c50f1b-c316-4110-9cce-5c24c65a1eaa")
 	)
-	(text "PicoMega (RP2354B) replaces Mega 2560 Pro Mini\n- 3.3V logic: 7-Segment (MAX7219) and Shift-Reg get 3.3V signal levels (inputs are 5V tolerant)\n- Pots are supplied with 3.3V (ADC max 3.3V)\n- Removed vs. Mega version: Switch 7-10, Stepper 2, Shift-Reg 2, Servo 2, Analog 3, Encoder 4, Reset button"
+	(text "PicoMega (RP2354B) replaces Mega 2560 Pro Mini\n- 3.3V logic: 7-Segment (MAX7219) and Shift-Reg get 3.3V signal levels (inputs are 5V tolerant)\n- Pots are supplied with 3.3V (ADC max 3.3V)\n- Removed vs. Mega version: Switch 7-10, Stepper 2, Shift-Reg 2, Servo 2, Analog 3, Encoder 4"
 		(exclude_from_sim no)
 		(at 101.6 266.7 0)
 		(effects
@@ -5743,6 +6093,26 @@
 			(justify left bottom)
 		)
 		(uuid "fed65b5c-6381-421c-8642-87e49e8817f7")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 262.89 148.59 0)
+		(size 44.45 29.21)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5b658314-a5c8-4ade-b75a-efeb77f4858b")
 	)
 	(junction
 		(at 257.81 61.976)
@@ -6058,6 +6428,16 @@
 		)
 		(uuid "99632214-d095-4887-8871-11a2842068a5")
 	)
+	(wire
+		(pts
+			(xy 279.4 172.72) (xy 283.21 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dd792a7-3217-4289-af1b-dad05c128c87")
+	)
 	(polyline
 		(pts
 			(xy 231.648 46.228) (xy 231.648 69.723)
@@ -6138,6 +6518,16 @@
 		)
 		(uuid "c2d02d20-dd08-498a-b2a7-f71753410839")
 	)
+	(wire
+		(pts
+			(xy 279.4 161.29) (xy 283.21 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74e4306-e534-4a56-965d-a1835bebc91f")
+	)
 	(polyline
 		(pts
 			(xy 194.818 147.828) (xy 224.028 147.828)
@@ -6148,6 +6538,16 @@
 		)
 		(uuid "e71806b7-c4a6-4b67-9e70-dccd785c320a")
 	)
+	(wire
+		(pts
+			(xy 293.37 161.29) (xy 297.18 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e93c81e4-6352-41d4-abe9-4dedfdef4c8d")
+	)
 	(polyline
 		(pts
 			(xy 235.712 46.482) (xy 235.712 79.248)
@@ -6157,6 +6557,16 @@
 			(type default)
 		)
 		(uuid "f8f3d737-6c91-47bf-8dc1-f83f924f5335")
+	)
+	(wire
+		(pts
+			(xy 293.37 172.72) (xy 297.18 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdf8ab06-844a-4396-a3d0-c27f84de139a")
 	)
 	(global_label "GND"
 		(shape passive)
@@ -6203,30 +6613,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 132.08 245.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "03f638ae-9800-494d-abbb-069cf139f377")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -6974,6 +7360,30 @@
 			)
 		)
 	)
+	(global_label "BOOT_SEL"
+		(shape input)
+		(at 279.4 161.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "40066ffd-500f-4386-87fc-ef9432176baf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.8162 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SW03-1"
 		(shape input)
 		(at 109.22 232.41 180)
@@ -7238,6 +7648,30 @@
 			)
 		)
 	)
+	(global_label "RESET"
+		(shape input)
+		(at 279.4 172.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4feb5300-7e6b-4596-90ec-2d6e9b6ca2be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.3239 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "STEPPER1_1"
 		(shape input)
 		(at 101.346 60.198 270)
@@ -7259,6 +7693,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BOOT_SEL"
+		(shape input)
+		(at 132.08 245.11 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5461ea4f-c760-44aa-8fad-e60bf99576b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 143.6638 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -7862,8 +8320,8 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
+	(global_label "RESET"
+		(shape input)
 		(at 172.72 245.11 180)
 		(fields_autoplaced yes)
 		(effects
@@ -7872,9 +8330,9 @@
 			)
 			(justify right)
 		)
-		(uuid "7fa59aad-5e4c-4027-ba7a-2b41cd7834ff")
+		(uuid "8157462e-7ffd-4ff8-9ce8-1da7f84b71e9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.72 245.11 0)
+			(at 164.6439 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,6 +8485,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 297.18 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "870d432f-e5f5-4745-bb4b-783e879960c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 303.3747 161.2106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -9443,6 +9925,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 297.18 172.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e1b30108-d34c-4674-962b-1371153d065b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 303.3747 172.6406 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -12695,6 +13201,98 @@
 		)
 	)
 	(symbol
+		(lib_name "Switch_SMD_5x5_Wuerth_1")
+		(lib_id "MobiFlight:Switch_SMD_5x5_Wuerth")
+		(at 288.29 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39fcea90-8985-4d33-9c01-d0e4fd7a1677")
+		(property "Reference" "SW1"
+			(at 288.29 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BOOT_SEL"
+			(at 288.29 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Own_Library:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
+			(at 288.29 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 288.29 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C92589"
+			(at 288.29 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2eeec6f2-9360-40c5-b392-e42f2c13b220")
+		)
+		(pin "2"
+			(uuid "ace0d085-d598-48eb-9593-816560156839")
+		)
+		(instances
+			(project "prototyping-board-picomega"
+				(path "/fd470e95-4861-44fe-b1e4-6d8a7c66e144"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MobiFlight:MountingHole 3.2mm")
 		(at 37.846 181.864 0)
 		(unit 1)
@@ -13009,6 +13607,98 @@
 			(project "prototyping-board-picomega"
 				(path "/fd470e95-4861-44fe-b1e4-6d8a7c66e144"
 					(reference "#FLG0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Switch_SMD_5x5_Wuerth_2")
+		(lib_id "MobiFlight:Switch_SMD_5x5_Wuerth")
+		(at 288.29 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "560ecbd3-1885-44e7-a3d6-814d2331640c")
+		(property "Reference" "SW2"
+			(at 288.29 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RESET"
+			(at 288.29 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Own_Library:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
+			(at 288.29 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 288.29 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C92589"
+			(at 288.29 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "712218ee-e652-4951-ba3b-db81f19a1e24")
+		)
+		(pin "1"
+			(uuid "e0c64c35-904c-47c5-b85f-72c35c44c901")
+		)
+		(instances
+			(project "prototyping-board-picomega"
+				(path "/fd470e95-4861-44fe-b1e4-6d8a7c66e144"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
