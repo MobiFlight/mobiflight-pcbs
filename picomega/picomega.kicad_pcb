@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "PicoMega")
-		(date "2026-08")
-		(rev "1.0.0")
+		(date "2026-12")
+		(rev "1.1")
 		(company "MobiFlight")
 	)
 	(layers
